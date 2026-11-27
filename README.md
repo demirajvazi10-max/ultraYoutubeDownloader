@@ -2,6 +2,8 @@
 
 > Accessible downloader for video and audio from YouTube and 1000+ other sites — one link or a whole list at once. Part of the Ultra family of apps.
 
+[![Ultra YouTube Downloader on AlternativeTo](https://alternativeto.net/static/badges/badge-compact-color.svg)](https://alternativeto.net/software/ultra-youtube-downloader/about/)
+
 **Version 2.0.0**
 
 ---
