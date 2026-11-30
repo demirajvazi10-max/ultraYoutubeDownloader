@@ -62,7 +62,10 @@ namespace UltraYoutubeDownloader
             // scale, the user gets scrollbars instead of silently clipped content.
             var scrollHost = new ScrollViewer
             {
-                HorizontalScrollBarVisibility = ScrollBarVisibility.Auto,
+                // Horizontal scrolling is DISABLED on purpose: with it enabled the content is measured
+                // with infinite width, so WrapPanels (the row of download buttons) never wrap and run
+                // off the right edge of the window. Vertical scrolling stays as the safety net.
+                HorizontalScrollBarVisibility = ScrollBarVisibility.Disabled,
                 VerticalScrollBarVisibility = ScrollBarVisibility.Auto,
                 Content = scaleRoot
             };

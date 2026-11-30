@@ -2,11 +2,12 @@
 
 > Accessible downloader for video and audio from YouTube and 1000+ other sites — one link or a whole list at once. Part of the Ultra family of apps.
 
-[![Ultra YouTube Downloader on AlternativeTo](https://alternativeto.net/static/badges/badge-compact-color.svg)](https://alternativeto.net/software/ultra-youtube-downloader/about/)
-
 **Version 2.0.0**
 
 ---
+## Screenshots
+
+![Ultra YouTube Downloader main window: link box, format and folder settings, the download list and the Download all, Stop, Options, Remove, Retry and Clear buttons](screenshots/ultra-youtube-downloader-1-main.png)
 
 ## What is this?
 
@@ -91,6 +92,7 @@ Or open `UltraYoutubeDownloader.slnx` in Visual Studio.
 - Status messages are raised as live-region events, so JAWS and NVDA read them without moving focus.
 - **View menu**: Dark / Light / High-contrast theme, text and control size, and **Language** (English / Serbian). On first start with a screen reader running, the high-contrast theme is chosen automatically.
 - Unexpected errors are shown instead of the app closing silently.
+- The row of download buttons wraps onto as many lines as the window needs, so every button stays visible at any window size and text size, without sideways scrolling.
 
 ## Supporting the project
 
