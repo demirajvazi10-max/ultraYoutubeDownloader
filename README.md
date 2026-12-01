@@ -2,7 +2,7 @@
 
 > Accessible downloader for video and audio from YouTube and 1000+ other sites — one link or a whole list at once. Part of the Ultra family of apps.
 
-**Version 2.0.0**
+**Version 2.0.2**
 
 ---
 ## Screenshots

@@ -5,7 +5,7 @@
 
 #define MyAppName "Ultra YouTube Downloader"
 #ifndef MyAppVersion
-  #define MyAppVersion "2.0.0"
+  #define MyAppVersion "2.0.2"
 #endif
 #define MyAppPublisher "Demir Ajvazi"
 #define MyAppExeName "UltraYoutubeDownloader.exe"
